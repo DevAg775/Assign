@@ -23,7 +23,7 @@ export default function Hero() {
                 href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
                 className="inline-flex justify-center bg-blue-600 hover:bg-blue-500 text-white font-semibold px-8 py-4 rounded-lg transition-colors"
               >
-                Enrol now
+                Enroll now
               </a>
               <a
                 href="#curriculum"
